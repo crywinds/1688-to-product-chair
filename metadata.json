@@ -1,0 +1,6 @@
+{
+  "name": "Copy of 1688 (椅專用)",
+  "description": "Extract product data from 1688.com HTML source code and convert it into a WooCommerce-compatible CSV format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
